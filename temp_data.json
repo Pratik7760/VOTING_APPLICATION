@@ -1,0 +1,15 @@
+{
+    "name": "Pratik Poudel",
+    "party": "Democratic",
+    "age": 23,
+    "votes": [{
+            "user": "611f71320e8f3e001f4e4ef6",
+            "vottedAt": "2024-02-20T08:00:00.000Z"
+        },
+        {
+            "user": "611f71440e8f3e001f4e4ef8",
+            "vottedAt": "2024-02-21T08:15:00.000Z"
+        }
+    ],
+    "voteCount": 2
+}
